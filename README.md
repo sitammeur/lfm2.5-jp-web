@@ -46,6 +46,7 @@ The project is structured as follows:
 - **Transformers.js**: JavaScript library for running Hugging Face models in the browser.
 - **Marked**: Markdown parser for rendering model responses.
 - **DOMPurify**: DOM-only XSS sanitizer for secure HTML rendering.
+- **MathJax**: JavaScript library for rendering mathematical expressions.
 
 ## Getting Started
 
