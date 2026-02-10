@@ -51,7 +51,7 @@ The project is structured as follows:
 
 To get started with this project, follow the steps below:
 
-1. Clone the repository: `git clone https://github.com/sitamgithub-MSIT/lfm2.5-jp-web.git`
+1. Clone the repository: `git clone https://github.com/sitammeur/lfm2.5-jp-web.git`
 2. Change the directory: `cd lfm2.5-jp-web`
 3. Install the required dependencies: `npm install`
 4. Run the application: `npm run dev`
@@ -62,7 +62,7 @@ Open your local host to view the web application in your browser at `http://loca
 
 The application allows users to chat with LFM2.5-1.2B-JP, a large language model by LiquidAI optimized for Japanese, that operates within web browsers via 🤗 Transformers.js and ONNX Runtime Web.
 
-To see results, please refer to the live version of the application [here](https://huggingface.co/spaces/sitamgithub-MSIT/LFM-2.5-JP-WebGPU), which is deployed on Hugging Face Spaces.
+To see results, please refer to the live version of the application [here](https://huggingface.co/spaces/sitammeur/LFM2.5-JP-WebGPU), which is deployed on Hugging Face Spaces.
 
 ## Contributing
 
