@@ -28,7 +28,7 @@ export default function Chat({ messages }) {
       {empty ? (
         <div className="text-xl">
           <span className="text-gray-500 dark:text-gray-300">
-            Hi there! How can I assist you today? 😊
+          こんにちは！本日はどのようなご用件でしょうか？😊
           </span>
         </div>
       ) : (
