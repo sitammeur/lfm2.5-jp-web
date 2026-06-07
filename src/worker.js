@@ -9,7 +9,7 @@ import {
  * This class uses the Singleton pattern to enable lazy-loading of the pipeline
  */
 class TextGenerationPipeline {
-  static model_id = "LiquidAI/LFM2.5-1.2B-JP-ONNX";
+  static model_id = "LiquidAI/LFM2.5-1.2B-JP-202606-ONNX";
 
   static async getInstance(progress_callback = null) {
     this.tokenizer ??= AutoTokenizer.from_pretrained(this.model_id, {
@@ -76,7 +76,7 @@ async function generate(messages) {
 
     // Sampling
     do_sample: true,
-    temperature: 0.3,
+    temperature: 0.1,
     repetition_penalty: 1.05,
 
     max_new_tokens: 512,
