@@ -1,0 +1,13 @@
+# Local build output (Vercel builds its own)
+/build
+
+# Docs and repo files
+README.md
+LICENSE
+
+# Dev-only tools (vite build doesn't use them)
+eslint.config.js
+.vscode
+.idea
+coverage
+*.log
